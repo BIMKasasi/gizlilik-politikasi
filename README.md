@@ -22,7 +22,7 @@ Corp yalnız sunucu yönetiminin açtığı özellikler için gereken verileri i
 | **Özel komut, ses kilidi, rol menüsü:** yetkili/izinli kişi listeleri | Kimin hangi rolü verebileceğini veya hangi kanala girebileceğini belirlemek | Sunucu yönetimi değiştirene kadar |
 | **Hoş geldin teslim kayıtları** (kime, hangi kanalda, ne zaman) | Aynı karşılama mesajının iki kez gönderilmemesi | 30 gün |
 | **Hayalet etiket iş kayıtları** | Etiket mesajının gönderilip silindiğini doğrulamak | 7 gün |
-| **Komut kullanım kayıtları:** komut adı, kullanıcı, sunucu ve kanal numarası. **Komut içeriği ve argümanları kaydedilmez.** | Kötüye kullanımın ve hataların tespiti, hizmet güvenliği | [SAKLAMA SÜRESİ, ör. 90 gün] |
+| **Komut kullanım kayıtları:** komut adı, kullanıcı, sunucu ve kanal numarası. **Komut içeriği ve argümanları kaydedilmez.** | Kötüye kullanımın ve hataların tespiti, hizmet güvenliği | 30 gün |
 | Kısa bekleme (cooldown) kayıtları | Aynı komutun art arda çalıştırılmasını önlemek | Birkaç saniye |
 
 ### Mesaj içeriği, üye listesi ve ses verileri
